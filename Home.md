@@ -63,7 +63,7 @@ Como professor-orientador, quero associar um aluno a um professor orientador par
 
 **Requisitos:** RF09 · RF10
 
-**Status:** ⚪ **Não iniciado**
+**Status:** ✅ **Concluído**
 
 Como professor de disciplina, quero visualizar o status de conclusão dos portfólios para identificar quais alunos já finalizaram todas as seções.
 
@@ -79,7 +79,7 @@ Como professor de disciplina, quero visualizar o status de conclusão dos portf�
 
 **Requisitos:** RF04 · RF06
 
-**Status:** 🟠 **Em execução**
+**Status:** ✅ **Concluído**
 
 Como aluno, quero enviar uma seção do meu TG para o orientador revisar e dar feedback, economizando tempo e reduzindo custos com correções.
 
@@ -95,7 +95,7 @@ Como aluno, quero enviar uma seção do meu TG para o orientador revisar e dar f
 
 **Requisitos:** RF05 · RF06
 
-**Status:** 🟠 **Em execução**
+**Status:** ✅ **Concluído**
 
 Como orientador, quero corrigir e registrar feedback em cada seção enviada pelo aluno para acompanhar sua evolução.
 
@@ -111,7 +111,7 @@ Como orientador, quero corrigir e registrar feedback em cada seção enviada pel
 
 **Requisitos:** RF03 · RF06
 
-**Status:** ⚪ **Não iniciado**
+**Status:** ✅ **Concluído**
 
 Como administrador, quero atualizar automaticamente as relações entre alunos e professores ao importar um novo CSV, garantindo que o sistema reflita sempre a situação mais recente da turma.
 
@@ -127,7 +127,7 @@ Como administrador, quero atualizar automaticamente as relações entre alunos e
 
 **Requisitos:** RF07 · RF08
 
-**Status:** ⚪ **Não iniciado**
+**Status:** ✅ **Concluído**
 
 Como professor-orientador, quero visualizar o histórico de revisões de cada seção para acompanhar a evolução do trabalho, evitando desperdício de tempo e garantindo melhor eficácia.
 
@@ -143,7 +143,7 @@ Como professor-orientador, quero visualizar o histórico de revisões de cada se
 
 **Requisitos:** RF11 · RF12
 
-**Status:** ⚪ **Não iniciado**
+**Status:** ✅ **Concluído**
 
 Como aluno, quero gerar automaticamente o TG final em formato Markdown (MD) para entregar de acordo com o padrão exigido pela instituição.
 
